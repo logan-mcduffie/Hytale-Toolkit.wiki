@@ -4,13 +4,13 @@ A complete toolkit for Hytale server mod development.
 
 ## Getting Started
 
-New here? Start with the **[Setup Guide](Setup)** to decompile the server and generate documentation.
+New here? Start with the **[Setup Guide](1.-Setup)** to decompile the server and generate documentation.
 
 ## Wiki Pages
 
-- **[Setup Guide](Setup)** - Decompile the Hytale server and generate Javadocs
-- **[Hytale RAG](Hytale-RAG)** - AI-powered semantic search for code and game data
-- **[Plugin Template](Plugin-Template)** - Maven project template to start your mod
+- **[Setup Guide](1.-Setup)** - Decompile the Hytale server and generate Javadocs
+- **[Hytale RAG Database](2.-Hytale-RAG-Database)** - AI-powered semantic search for code and game data
+- **[Making Your First Mod](3.-Making-Your-First-Mod)** - Create your first Hytale server mod
 
 ## Repository Overview
 

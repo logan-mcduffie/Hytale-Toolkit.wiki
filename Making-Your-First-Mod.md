@@ -1,6 +1,6 @@
 # Plugin Template
 
-A Maven project template for creating Hytale server plugins. Use this as a starting point for your mod.
+This guide walks you through creating a Hytale server mod using the `plugin-template` included in this toolkit.
 
 ## Quick Start with AI
 
